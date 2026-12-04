@@ -53,6 +53,16 @@ func main() {
 }
 ```
 
+## Reading served files
+
+`fetch.Files{}` is a `files.Reader` over GET: a 404 is exactly `files.ErrNotExist`. Code that reads the disk on a server
+reads the same paths from the site in a browser Web Worker. `ReadFile` waits for the answer, so call it from a
+goroutine or a Worker. Source: [files.go](files.go).
+
+```go
+tf, err := pdf.LoadDeclared(font.Declare("Roboto", "/fonts/"), fetch.Files{})
+```
+
 ## Documentation
 
 - [Base URL & Endpoint Resolution](docs/BASE_URL.md) - How URLs are resolved automatically
