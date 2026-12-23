@@ -10,7 +10,7 @@ import (
 //
 // ReadFile waits for the answer: call it from a goroutine or a Web Worker, never from the page's main thread.
 //
-//	tf, err := pdf.LoadDeclared(font.Declare("Roboto", "/fonts/"), fetch.Files{})
+//	tf, err := pdf.LoadDeclared(font.Declare("Roboto", "/"), fetch.Files{})
 type Files struct{}
 
 var _ files.Reader = Files{}

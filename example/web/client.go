@@ -3,7 +3,7 @@
 package main
 
 import (
-	"syscall/js"
+	"webtyp.com/js"
 
 	"webtyp.com/fetch"
 )

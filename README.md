@@ -60,7 +60,7 @@ reads the same paths from the site in a browser Web Worker. `ReadFile` waits for
 goroutine or a Worker. Source: [files.go](files.go).
 
 ```go
-tf, err := pdf.LoadDeclared(font.Declare("Roboto", "/fonts/"), fetch.Files{})
+tf, err := pdf.LoadDeclared(font.Declare("Roboto", "/"), fetch.Files{})
 ```
 
 ## Documentation
